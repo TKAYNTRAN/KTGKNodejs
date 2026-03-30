@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messaging System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <h1>Messaging System</h1>
+            <div class="user-selector">
+                <label for="currentUser">Current User:</label>
+                <select id="currentUser">
+                    <option value="user1">User 1</option>
+                    <option value="user2">User 2</option>
+                    <option value="user3">User 3</option>
+                </select>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <!-- Conversations List -->
+            <aside class="conversations-panel">
+                <div class="panel-header">
+                    <h2>Conversations</h2>
+                    <button id="newConversationBtn" class="btn btn-primary btn-sm">+ New</button>
+                </div>
+                <div id="conversationsList" class="conversations-list">
+                    <!-- Conversations will be loaded here -->
+                </div>
+            </aside>
+
+            <!-- Chat Area -->
+            <section class="chat-panel">
+                <div class="chat-header">
+                    <h3 id="chatTitle">Select a conversation</h3>
+                </div>
+                
+                <div id="messagesContainer" class="messages-container">
+                    <!-- Messages will be loaded here -->
+                </div>
+
+                <div class="message-input">
+                    <textarea id="messageInput" placeholder="Type your message..." rows="2"></textarea>
+                    <div class="input-actions">
+                        <input type="file" id="fileInput" accept="image/*,video/*,.pdf,.doc,.docx" style="display: none;">
+                        <button id="attachBtn" class="btn btn-secondary">📎 Attach</button>
+                        <button id="sendBtn" class="btn btn-primary">Send</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Loading indicator -->
+    <div id="loadingIndicator" class="loading" style="display: none;">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Toast notifications -->
+    <div id="toast" class="toast" style="display: none;"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
